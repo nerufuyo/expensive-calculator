@@ -1,32 +1,21 @@
-# React + TypeScript + Vite
+<img src=".github/banner.jpg" alt="Expensive Calculator: 2 + 2 = Rp 22.498" width="100%">
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# Expensive Calculator
 
-Currently, two official plugins are available:
+| Item | Price |
+|---|---:|
+| Compute time | Rp 14.999 |
+| Platform fee | Rp 7.499 |
+| **One answer** | **Rp 22.498** |
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+You log in, you type a sum, you press `=`, and you get this bill with a QR code to pay it. No payment, no answer.
 
-## React Compiler
+**Before you complain to your bank**
+- It's a joke. No payment happens and there is no backend
+- The QR code isn't a real QRIS. It's a picture from `api.qrserver.com` with plain text inside
+- It waits for your payment forever. Close the dialog and the answer is gone
+- The login is checked in the browser, and the demo account is printed under the form
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**How to get it for free:** press another operator instead of `=` and it shows the running total.
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
-
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+To open your own branch: `npm install`, then `npm run dev`. It is all in `src/App.tsx`, with React 19, TypeScript, Vite, Tailwind CSS 4 and Base UI.
